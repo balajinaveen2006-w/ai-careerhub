@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI CareerHub – AI-Powered Job Search, Resume Analyzer & Career Intelligence Platform
 
 A production-grade Micro-SaaS career intelligence platform engineered with **React 18**, **Vite**, **Tailwind CSS**, **Node.js**, **Express**, **MongoDB**, and **Gemini AI**. Built specifically to showcase senior frontend architecture, scalable state management, and real-world full-stack development skills.
@@ -131,3 +132,6 @@ When adding this project to your resume, use these high-impact bullet points:
 
 ## 📜 License
 MIT License. Built for developer portfolio showcases.
+=======
+# ai-careerhub
+>>>>>>> 8a34854dea2940eec2dcfaa03439254b1fa0cac6
